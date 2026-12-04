@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://35pv4cjli2ts"]
+
+[ext_resource type="Script" uid="uid://c5dkycekluenu" path="res://scripts/parte2/parte2_preguntas/parte_2_preguntas_main.gd" id="1_adfss"]
+[ext_resource type="Texture2D" uid="uid://hhkicd05dkrd" path="res://assets/backgrounds/campos/campo3.jpeg" id="2_f1a2x"]
+[ext_resource type="Texture2D" uid="uid://dt2wac2305jr3" path="res://assets/sprite/mago/mago normal.png" id="3_hbkvb"]
+[ext_resource type="Script" uid="uid://b03v23lgnnvjx" path="res://scripts/parte2/mago_normal_p2.gd" id="4_vtjnc"]
+[ext_resource type="Texture2D" uid="uid://dmlsjanjidir4" path="res://assets/backgrounds/objetosVarios/brain nourishment.jpg" id="5_q1f4w"]
+[ext_resource type="Texture2D" uid="uid://3jmycyu0gkx" path="res://assets/sprite/blob verde/BLOB NORMAL.png" id="6_7p4dg"]
+[ext_resource type="Script" uid="uid://du1gm8hhk7rv" path="res://scripts/parte2/blob_normal_p2.gd" id="7_rxhvx"]
+[ext_resource type="Script" uid="uid://d3ve0wnkk1eib" path="res://scripts/parte2/blob_normal_seVap2.gd" id="8_r6xkm"]
+[ext_resource type="Texture2D" uid="uid://c1bv4qn26xkf4" path="res://assets/sprite/blob verde/BLOB PREOCUPADO.png" id="9_a3b4i"]
+[ext_resource type="Texture2D" uid="uid://dm8v408n8uh7k" path="res://assets/backgrounds/objetosVarios/sol_SF.png" id="10_cgoiu"]
+[ext_resource type="Script" uid="uid://c4irm0rm100ny" path="res://scripts/parte2/parte2_preguntas/cuadro_preguntas.gd" id="11_adfss"]
+[ext_resource type="Script" uid="uid://b1ve30uxk3jar" path="res://scripts/parte2/parte2_preguntas/btn_a.gd" id="12_bfhr5"]
+[ext_resource type="Script" uid="uid://dti6utvvyljw6" path="res://scripts/parte2/parte2_preguntas/btn_b.gd" id="13_ql0ho"]
+[ext_resource type="Script" uid="uid://hn3tptokxi83" path="res://scripts/parte2/parte2_preguntas/btn_d.gd" id="14_qud4w"]
+[ext_resource type="Script" uid="uid://d2p52c8kjvtjh" path="res://scripts/parte2/parte2_preguntas/btn_c.gd" id="15_wb2mi"]
+[ext_resource type="Script" uid="uid://kq54y62lhrtb" path="res://scripts/parte2/parte2_preguntas/pregunta.gd" id="16_adfss"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p1er8"]
+bg_color = Color(0.8449457, 0, 0.39023766, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yloa1"]
+bg_color = Color(0.9217907, 0.16146424, 0.59565157, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eaph3"]
+bg_color = Color(0.5437503, 0.2519599, 0.64493185, 1)
+
+[node name="Node2D" type="Node2D" unique_id=261693235]
+script = ExtResource("1_adfss")
+
+[node name="Campo3" type="Sprite2D" parent="." unique_id=369724777]
+position = Vector2(579.00006, 324)
+scale = Vector2(0.72125, 0.5358333)
+texture = ExtResource("2_f1a2x")
+
+[node name="MagoNormal" type="Sprite2D" parent="." unique_id=2100189113]
+position = Vector2(754, 440)
+scale = Vector2(0.6142857, 0.50584793)
+texture = ExtResource("3_hbkvb")
+script = ExtResource("4_vtjnc")
+
+[node name="BrainNourishment" type="Sprite2D" parent="." unique_id=2138876146]
+visible = false
+position = Vector2(579, 326)
+texture = ExtResource("5_q1f4w")
+
+[node name="BlobNormal" type="Sprite2D" parent="." unique_id=175799347]
+position = Vector2(981, 368)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("6_7p4dg")
+flip_h = true
+script = ExtResource("7_rxhvx")
+
+[node name="BlobNormal2" type="Sprite2D" parent="." unique_id=151908314]
+position = Vector2(959.99994, 519)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("6_7p4dg")
+flip_h = true
+script = ExtResource("8_r6xkm")
+
+[node name="BlobPreocupado" type="Sprite2D" parent="." unique_id=1669550151]
+position = Vector2(1322, 512)
+scale = Vector2(0.12, 0.12)
+texture = ExtResource("9_a3b4i")
+
+[node name="SolSf" type="Sprite2D" parent="." unique_id=1389021549]
+position = Vector2(182, 146)
+scale = Vector2(0.6, 0.614)
+texture = ExtResource("10_cgoiu")
+
+[node name="Opciones" type="GridContainer" parent="." unique_id=345751724]
+offset_left = 130.0
+offset_top = 436.0
+offset_right = 1036.0
+offset_bottom = 575.0
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 2
+script = ExtResource("11_adfss")
+
+[node name="btnA" type="Button" parent="Opciones" unique_id=1344240944]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.48897147, 0.76366454, 0.37715545, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_p1er8")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_yloa1")
+text = "hola"
+script = ExtResource("12_bfhr5")
+
+[node name="btnB" type="Button" parent="Opciones" unique_id=1805992894]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.5823122, 0.874215, 0.46371007, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_p1er8")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_yloa1")
+text = "hola"
+script = ExtResource("13_ql0ho")
+
+[node name="btnD" type="Button" parent="Opciones" unique_id=2136598182]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.48897147, 0.76366454, 0.37715545, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_p1er8")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_yloa1")
+text = "hola"
+script = ExtResource("14_qud4w")
+
+[node name="btnC" type="Button" parent="Opciones" unique_id=1626119508]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.48897147, 0.76366454, 0.37715545, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_p1er8")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_yloa1")
+text = "hola"
+script = ExtResource("15_wb2mi")
+
+[node name="Pregunta" type="Label" parent="." unique_id=1829609699]
+offset_left = 128.0
+offset_top = 267.0
+offset_right = 1035.0
+offset_bottom = 401.0
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = SubResource("StyleBoxFlat_eaph3")
+text = "PREGUNTA
+"
+script = ExtResource("16_adfss")

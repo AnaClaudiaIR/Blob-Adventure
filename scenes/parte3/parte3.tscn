@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://kns3squnblpl"]
+
+[ext_resource type="Texture2D" uid="uid://bmousrbyh85py" path="res://assets/backgrounds/campos/campo1.jpeg" id="1_5rewr"]
+[ext_resource type="Texture2D" uid="uid://3jmycyu0gkx" path="res://assets/sprite/blob verde/BLOB NORMAL.png" id="2_1nfna"]
+[ext_resource type="Script" uid="uid://b0wiahlb05a4u" path="res://scripts/parte3/blob_normalp3.gd" id="3_yhsdj"]
+
+[node name="Node2D" type="Node2D" unique_id=123994187]
+
+[node name="Campo1" type="Sprite2D" parent="." unique_id=1400622862]
+position = Vector2(637, 193)
+scale = Vector2(0.870625, 0.8408333)
+texture = ExtResource("1_5rewr")
+
+[node name="BlobNormal" type="Sprite2D" parent="." unique_id=1804099672]
+position = Vector2(-63, 563)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("2_1nfna")
+script = ExtResource("3_yhsdj")

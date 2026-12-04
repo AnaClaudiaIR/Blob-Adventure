@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bmvrjw03c3jgs"]
+
+[ext_resource type="Texture2D" uid="uid://bwc5esyh0hvpi" path="res://assets/sprite/BOTON_EMPEZAR.png" id="1_iuonh"]
+[ext_resource type="Script" uid="uid://dih32hkwx7yad" path="res://scripts/main/buttonEmpezar.gd" id="2_k2fmo"]
+
+[sub_resource type="GDScript" id="GDScript_0wfyh"]
+script/source = "extends Label
+
+func _ready() -> void:
+	# 1. Empieza completamente invisible/oculto
+	visible = true
+	
+
+func aparecer() -> void:
+	# 2. Espera los segundos que quieras antes de salir
+	await get_tree().create_timer(10.0).timeout
+	
+	# 3. Se muestra en pantalla
+	visible = true
+	
+	# 4. Se queda en pantalla el tiempo que quieras (ejemplo: 2 segundos)
+	await get_tree().create_timer(3.0).timeout
+	
+	# 5. Se vuelve a ocultar (o pon queue_free() si ya no vuelve a salir nunca)
+	visible = true
+"
+
+[node name="Main" type="Node2D" unique_id=1562099473]
+position = Vector2(1, 0)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=910733470]
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 1152.0
+offset_bottom = 652.0
+color = Color(0.70101994, 0.79942364, 0.3236147, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="." unique_id=895035388]
+offset_left = 402.0
+offset_top = 430.0
+offset_right = 769.0
+offset_bottom = 572.0
+icon = ExtResource("1_iuonh")
+script = ExtResource("2_k2fmo")
+
+[node name="Label" type="Label" parent="." unique_id=591931602]
+offset_left = 220.0
+offset_top = 169.0
+offset_right = 922.0
+offset_bottom = 319.0
+theme_override_colors/font_color = Color(1.973361e-06, 0.74237835, 0.16893372, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 80
+text = "BLOB ADVENTURE"
+script = SubResource("GDScript_0wfyh")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

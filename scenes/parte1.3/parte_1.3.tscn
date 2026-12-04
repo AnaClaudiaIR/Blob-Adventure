@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dtp7k31318fry"]
+
+[ext_resource type="Texture2D" uid="uid://m4njimdnxath" path="res://assets/backgrounds/campos/campo6.jpeg" id="1_annvs"]
+[ext_resource type="Texture2D" uid="uid://3jmycyu0gkx" path="res://assets/sprite/blob verde/BLOB NORMAL.png" id="2_wayfk"]
+[ext_resource type="Script" uid="uid://ducoy2j5d7mr8" path="res://scripts/parte1.3/blob_normal1.3.gd" id="3_4cqjs"]
+[ext_resource type="Texture2D" uid="uid://dm8v408n8uh7k" path="res://assets/backgrounds/objetosVarios/sol_SF.png" id="4_wayfk"]
+
+[node name="Node2D" type="Node2D" unique_id=1872348680]
+
+[node name="Campo6" type="Sprite2D" parent="." unique_id=394199843]
+position = Vector2(581.5, 327)
+scale = Vector2(0.726875, 0.53499997)
+texture = ExtResource("1_annvs")
+
+[node name="BlobNormal" type="Sprite2D" parent="." unique_id=151537320]
+position = Vector2(-138, 456)
+scale = Vector2(0.27, 0.27)
+texture = ExtResource("2_wayfk")
+script = ExtResource("3_4cqjs")
+
+[node name="SolSf" type="Sprite2D" parent="." unique_id=1529732703]
+position = Vector2(148.00002, 149)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("4_wayfk")

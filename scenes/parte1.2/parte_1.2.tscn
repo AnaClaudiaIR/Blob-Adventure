@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dl5dujbvxw5pg"]
+
+[ext_resource type="Texture2D" uid="uid://dp6hd0q6lsfwi" path="res://assets/backgrounds/casa_blob/fondo_entrada.jpg" id="1_ld634"]
+[ext_resource type="Texture2D" uid="uid://3jmycyu0gkx" path="res://assets/sprite/blob verde/BLOB NORMAL.png" id="2_84yk4"]
+[ext_resource type="Script" uid="uid://cs6s42agj4m5c" path="res://scripts/parte1.2/blob_normal1.2.gd" id="3_idcy4"]
+[ext_resource type="Texture2D" uid="uid://bxsfs68mgm10w" path="res://assets/backgrounds/objetosVarios/carta.png" id="4_xhey2"]
+[ext_resource type="Script" uid="uid://b5wjx7p3io7x1" path="res://scripts/parte1/carta.gd" id="5_ijdwl"]
+[ext_resource type="Texture2D" uid="uid://d2l6d2rn22d1l" path="res://assets/sprite/blob verde/BLOB CONFUNDIDO.png" id="6_q5o4b"]
+[ext_resource type="Script" uid="uid://dfxdjoamb3q14" path="res://scripts/parte1.2/blob_confundido.gd" id="7_kea7a"]
+[ext_resource type="Texture2D" uid="uid://bjvtsmp7yuwsq" path="res://assets/sprite/blob verde/BLOB ENFADADO.png" id="8_f0s5c"]
+[ext_resource type="Script" uid="uid://dwqmocgi4c6s8" path="res://scripts/parte1.2/blob_enfadado.gd" id="9_6i6pd"]
+
+[node name="Node2D" type="Node2D" unique_id=288699072]
+
+[node name="FondoEntrada" type="Sprite2D" parent="." unique_id=1328966228]
+position = Vector2(577, 209)
+scale = Vector2(1.0079168, 0.583125)
+texture = ExtResource("1_ld634")
+
+[node name="BlobNormal" type="Sprite2D" parent="." unique_id=2072484800]
+position = Vector2(541.00006, 779.00006)
+scale = Vector2(0.283, 0.283)
+texture = ExtResource("2_84yk4")
+script = ExtResource("3_idcy4")
+
+[node name="BlobConfundido" type="Sprite2D" parent="." unique_id=1577281491]
+position = Vector2(541, 359)
+scale = Vector2(0.283, 0.283)
+texture = ExtResource("6_q5o4b")
+script = ExtResource("7_kea7a")
+
+[node name="BlobEnfadado" type="Sprite2D" parent="." unique_id=309997624]
+position = Vector2(541, 359)
+scale = Vector2(0.283, 0.283)
+texture = ExtResource("8_f0s5c")
+script = ExtResource("9_6i6pd")
+
+[node name="Carta" type="Sprite2D" parent="." unique_id=1122743596]
+visible = false
+position = Vector2(585.375, 303.43753)
+scale = Vector2(1.8659911, 1.9596667)
+texture = ExtResource("4_xhey2")
+script = ExtResource("5_ijdwl")

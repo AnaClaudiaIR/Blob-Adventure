@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://bgkwe3fc4bjxy"]
+
+[ext_resource type="Texture2D" uid="uid://bdjokx4etdtmq" path="res://assets/backgrounds/casa_parte4/casaPuzzle.png" id="1_mmrtk"]
+[ext_resource type="Texture2D" uid="uid://dq4ufypb5hp2g" path="res://assets/sprite/nano/nano_feliz.png" id="2_4p2wo"]
+[ext_resource type="Texture2D" uid="uid://3jmycyu0gkx" path="res://assets/sprite/blob verde/BLOB NORMAL.png" id="3_6erkq"]
+[ext_resource type="Script" uid="uid://g57kcpw1jiia" path="res://scripts/parte4.1/nano_felizp4.1.gd" id="3_o3yxu"]
+[ext_resource type="Script" uid="uid://dogf8p6mevcw7" path="res://scripts/parte4.1/blob_normalp4.1.gd" id="4_o3yxu"]
+[ext_resource type="Texture2D" uid="uid://cl8asgycsilln" path="res://assets/sprite/nano/nano_molesto.png" id="6_n2yqw"]
+[ext_resource type="Script" uid="uid://dvl3ygmuyi3ec" path="res://scripts/parte4.1/nano_molesto4.1.gd" id="7_n2yqw"]
+[ext_resource type="Texture2D" uid="uid://c753t2jhugn12" path="res://assets/sprite/blob verde/BLOB SUDANDO.png" id="8_6cwcf"]
+[ext_resource type="Script" uid="uid://khqibohvjxup" path="res://scripts/parte4.1/blob_sudando4.1.gd" id="9_lk1lv"]
+[ext_resource type="Texture2D" uid="uid://btle3jldctumu" path="res://assets/sprite/nano/nano_hablando.png" id="10_0yo7x"]
+[ext_resource type="Script" uid="uid://daf5j74gxkwcs" path="res://scripts/parte4.1/nano_hablando4.1.gd" id="11_gihvg"]
+[ext_resource type="Texture2D" uid="uid://car1rqp6ppto3" path="res://icon.svg" id="12_dlma8"]
+[ext_resource type="Script" uid="uid://ve85vpqia1ko" path="res://scripts/parte4.1/iconLoUltimoHecho.gd" id="13_djjav"]
+[ext_resource type="Texture2D" uid="uid://bl13bp1re2kxq" path="res://assets/sprite/piezas_puzzle4.1/tile1.png" id="14_djjav"]
+[ext_resource type="Script" uid="uid://ddc7h3mbnv7js" path="res://scripts/parte4.1/parte4.1_puzzle/main_puzzle.gd" id="14_w2kqy"]
+[ext_resource type="Script" uid="uid://q8oubhrb34p7" path="res://scripts/parte4.1/parte4.1_puzzle/blob_feliz4.1.gd" id="15_5vnj8"]
+[ext_resource type="Texture2D" uid="uid://du85u6f8o4m4f" path="res://assets/sprite/piezas_puzzle4.1/tile2.png" id="16_5c06c"]
+[ext_resource type="Texture2D" uid="uid://p71pcfw5570f" path="res://assets/sprite/piezas_puzzle4.1/tile3.png" id="17_5vnj8"]
+[ext_resource type="Texture2D" uid="uid://kgsjx5ce0jgm" path="res://assets/sprite/piezas_puzzle4.1/tile4.png" id="18_7ig44"]
+[ext_resource type="Texture2D" uid="uid://ct4ri51e27llc" path="res://assets/sprite/piezas_puzzle4.1/tile5.png" id="19_lvqcs"]
+[ext_resource type="Texture2D" uid="uid://3babhdkkhbst" path="res://assets/sprite/piezas_puzzle4.1/empty.png" id="20_k68h5"]
+[ext_resource type="Texture2D" uid="uid://bsndx2a3rogp3" path="res://assets/sprite/blob verde/BLOB FELIZ.png" id="21_5c06c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yloa1"]
+size = Vector2(751, 501)
+
+[node name="Node2D" type="Node2D" unique_id=765989688]
+
+[node name="CasaPuzzle" type="Sprite2D" parent="." unique_id=601752084]
+position = Vector2(595, 314.87497)
+scale = Vector2(1.7089136, 1.587384)
+texture = ExtResource("1_mmrtk")
+
+[node name="NanoFeliz" type="Sprite2D" parent="." unique_id=1746210864]
+position = Vector2(835, 518)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_4p2wo")
+script = ExtResource("3_o3yxu")
+
+[node name="BlobNormal" type="Sprite2D" parent="." unique_id=1541412587]
+position = Vector2(-243, 573)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("3_6erkq")
+script = ExtResource("4_o3yxu")
+
+[node name="NanoMolesto" type="Sprite2D" parent="." unique_id=2118643416]
+position = Vector2(838, 522)
+scale = Vector2(0.512, 0.52104205)
+texture = ExtResource("6_n2yqw")
+script = ExtResource("7_n2yqw")
+
+[node name="BlobSudando" type="Sprite2D" parent="." unique_id=124872196]
+position = Vector2(307, 573)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("8_6cwcf")
+script = ExtResource("9_lk1lv")
+
+[node name="NanoHablando" type="Sprite2D" parent="." unique_id=760197945]
+position = Vector2(835, 519)
+scale = Vector2(0.512, 0.521)
+texture = ExtResource("10_0yo7x")
+script = ExtResource("11_gihvg")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1905495440]
+visible = false
+position = Vector2(586, 327.00003)
+scale = Vector2(7.9023438, 5.453125)
+texture = ExtResource("12_dlma8")
+script = ExtResource("13_djjav")
+
+[node name="BlobFeliz" type="Sprite2D" parent="." unique_id=313017957]
+position = Vector2(307, 573)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("21_5c06c")
+script = ExtResource("15_5vnj8")
+
+[node name="mainPuzzle" type="Area2D" parent="." unique_id=1416583467]
+script = ExtResource("14_w2kqy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="mainPuzzle" unique_id=293083737]
+position = Vector2(592, 331)
+shape = SubResource("RectangleShape2D_yloa1")
+
+[node name="Tile1" type="Sprite2D" parent="mainPuzzle" unique_id=1341403622]
+position = Vector2(342, 206)
+texture = ExtResource("14_djjav")
+
+[node name="Tile2" type="Sprite2D" parent="mainPuzzle" unique_id=1021228082]
+position = Vector2(592, 206)
+texture = ExtResource("16_5c06c")
+
+[node name="Tile3" type="Sprite2D" parent="mainPuzzle" unique_id=39664620]
+position = Vector2(842, 206)
+texture = ExtResource("17_5vnj8")
+
+[node name="Tile4" type="Sprite2D" parent="mainPuzzle" unique_id=78564439]
+position = Vector2(342, 456)
+texture = ExtResource("18_7ig44")
+
+[node name="Tile5" type="Sprite2D" parent="mainPuzzle" unique_id=1157487935]
+position = Vector2(592, 456)
+texture = ExtResource("19_lvqcs")
+
+[node name="Tile6" type="Sprite2D" parent="mainPuzzle" unique_id=199988446]
+position = Vector2(842, 456)
+texture = ExtResource("20_k68h5")
+
+[node name="hasGanado" type="Label" parent="mainPuzzle" unique_id=1973810763]
+offset_left = 337.0
+offset_top = 257.0
+offset_right = 862.0
+offset_bottom = 381.0
+theme_override_colors/font_color = Color(0.9389609, 0.00072196126, 0.9394988, 1)
+theme_override_font_sizes/font_size = 90
+text = "Has Ganado"

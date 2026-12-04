@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://t77bsmaaksm1"]
+
+[ext_resource type="Texture2D" uid="uid://djjg30027xq8h" path="res://assets/backgrounds/fondo_campo_casa.png" id="1_ux1wx"]
+[ext_resource type="Texture2D" uid="uid://3jmycyu0gkx" path="res://assets/sprite/blob verde/BLOB NORMAL.png" id="2_yh4hc"]
+[ext_resource type="Script" uid="uid://cn02ettwv5w80" path="res://scripts/parte4/blob_normalp4.gd" id="3_gfvsn"]
+[ext_resource type="Texture2D" uid="uid://d2l6d2rn22d1l" path="res://assets/sprite/blob verde/BLOB CONFUNDIDO.png" id="4_gfvsn"]
+[ext_resource type="Script" uid="uid://bleagqn0g6jw7" path="res://scripts/parte4/blob_confundidop4.gd" id="5_3chf4"]
+
+[node name="Node2D" type="Node2D" unique_id=270510680]
+
+[node name="FondoCampoCasa" type="Sprite2D" parent="." unique_id=1537486908]
+position = Vector2(578, 326.5)
+scale = Vector2(1.7400295, 1.3076924)
+texture = ExtResource("1_ux1wx")
+
+[node name="BlobNormal" type="Sprite2D" parent="." unique_id=320089395]
+position = Vector2(-99, 606)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("2_yh4hc")
+script = ExtResource("3_gfvsn")
+
+[node name="BlobConfundido" type="Sprite2D" parent="." unique_id=1616214182]
+position = Vector2(-102, 604)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("4_gfvsn")
+script = ExtResource("5_3chf4")

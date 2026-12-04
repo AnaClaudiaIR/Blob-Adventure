@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://jhavmuj48nki"]
+
+[ext_resource type="Texture2D" uid="uid://d53r2mfos44i" path="res://assets/backgrounds/casa_blob/fondo_habitacion.png" id="1_xr5j3"]
+[ext_resource type="Texture2D" uid="uid://3jmycyu0gkx" path="res://assets/sprite/blob verde/BLOB NORMAL.png" id="2_0bw20"]
+[ext_resource type="Script" uid="uid://bu5ener68awhs" path="res://scripts/parte1/blob_normal.gd" id="3_sc4ll"]
+[ext_resource type="Script" uid="uid://dqwiaa04l1m3p" path="res://scripts/parte1/hablar.gd" id="4_4h6t4"]
+[ext_resource type="Script" uid="uid://xn577okgrkfg" path="res://scripts/parte1/fondo_1_cama_2.gd" id="5_xr5j3"]
+[ext_resource type="Texture2D" uid="uid://b4gtpwvfknx5n" path="res://assets/backgrounds/objetosVarios/calendario.png" id="6_u6d62"]
+[ext_resource type="Script" uid="uid://8tpa7winbe3g" path="res://scripts/parte1/calendario.gd" id="7_jhbsy"]
+[ext_resource type="Script" uid="uid://3nymjawa6le3" path="res://scripts/parte1/color_rect_principio.gd" id="8_hsek7"]
+[ext_resource type="Texture2D" uid="uid://c770nylafu683" path="res://assets/sprite/boton_saltar_2.png" id="9_sc4ll"]
+[ext_resource type="Script" uid="uid://b0pujlg2gjqqm" path="res://scripts/parte1/boton_saltar_p1.gd" id="10_4h6t4"]
+
+[sub_resource type="GDScript" id="GDScript_u1ha4"]
+script/source = "extends Node2D
+
+
+# Called when the node enters the scene tree for the first time.
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+
+
+func _on_boton_saltar_pressed() -> void:
+	get_tree().change_scene_to_file(\"res://scenes/parte2/parte_2.tscn\")
+"
+
+[node name="parte 1" type="Node2D" unique_id=472613020]
+script = SubResource("GDScript_u1ha4")
+
+[node name="FondoNegroPqNoseComoPonerLaCama" type="ColorRect" parent="." unique_id=944157601]
+offset_left = 2.0
+offset_right = 1152.0
+offset_bottom = 650.0
+color = Color(0.13319641, 0.13319641, 0.13319638, 1)
+
+[node name="Fondo1Cama" type="Sprite2D" parent="." unique_id=229395997]
+position = Vector2(582, 404)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("1_xr5j3")
+
+[node name="BlobNormal" type="Sprite2D" parent="Fondo1Cama" unique_id=924155095]
+position = Vector2(-31.875, -43.124985)
+scale = Vector2(0.12499999, 0.124374986)
+texture = ExtResource("2_0bw20")
+script = ExtResource("3_sc4ll")
+
+[node name="hablar" type="Label" parent="Fondo1Cama" unique_id=136590553]
+offset_left = -99.375
+offset_top = 103.75
+offset_right = 235.62485
+offset_bottom = 154.375
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_font_sizes/font_size = 25
+text = "Blob: Que sueño..."
+script = ExtResource("4_4h6t4")
+
+[node name="Fondo1Cama2" type="Sprite2D" parent="." unique_id=1717726723]
+position = Vector2(2388, 731.00006)
+scale = Vector2(7, 7)
+texture = ExtResource("1_xr5j3")
+script = ExtResource("5_xr5j3")
+
+[node name="Calendario" type="Sprite2D" parent="." unique_id=1247366671]
+position = Vector2(575.00006, 345)
+scale = Vector2(1.7771081, 1.3818898)
+texture = ExtResource("6_u6d62")
+script = ExtResource("7_jhbsy")
+
+[node name="CuadroNegroInicio" type="ColorRect" parent="." unique_id=817177464]
+offset_left = -23.0
+offset_top = -21.0
+offset_right = 1177.0
+offset_bottom = 679.0
+color = Color(0.06879827, 0.06879828, 0.06879828, 1)
+script = ExtResource("8_hsek7")
+
+[node name="BotonSaltar" type="Button" parent="." unique_id=1813478560]
+offset_left = 972.0
+offset_top = 546.0
+offset_right = 1100.0
+offset_bottom = 618.0
+icon = ExtResource("9_sc4ll")
+script = ExtResource("10_4h6t4")
+
+[connection signal="pressed" from="BotonSaltar" to="." method="_on_boton_saltar_pressed"]

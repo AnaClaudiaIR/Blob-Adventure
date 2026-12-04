@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b63ji67cwbqy5"]
+
+[ext_resource type="Texture2D" uid="uid://c6y5sj3gao88b" path="res://assets/backgrounds/noche.jpg" id="1_eib6r"]
+
+[node name="Node2D" type="Node2D" unique_id=1686736166]
+
+[node name="Noche" type="Sprite2D" parent="." unique_id=1849271259]
+position = Vector2(474, 383.00003)
+scale = Vector2(1.2049999, 0.655)
+texture = ExtResource("1_eib6r")
