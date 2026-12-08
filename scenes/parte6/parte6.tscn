@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://d2p83ugalqhvw"]
+
+[ext_resource type="Script" uid="uid://c1bsvbk6vh3sd" path="res://scripts/parte6/mapa_parte_6.gd" id="1_ywuqw"]
+[ext_resource type="Script" uid="uid://bu3rnc5ye37cy" path="res://scripts/parte6/blob_buscar_parte6.gd" id="2_ob1ir"]
+[ext_resource type="Texture2D" uid="uid://3jmycyu0gkx" path="res://assets/sprite/blob verde/BLOB NORMAL.png" id="3_dv23a"]
+
+[sub_resource type="Gradient" id="Gradient_lfvci"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_yloa1"]
+gradient = SubResource("Gradient_lfvci")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yloa1"]
+size = Vector2(20, 30)
+
+[node name="Mapa" type="Node2D" unique_id=750165937]
+script = ExtResource("1_ywuqw")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1117169567]
+
+[node name="Titulo" type="Label" parent="CanvasLayer" unique_id=547083475]
+offset_left = 45.0
+offset_top = 26.0
+offset_right = 360.0
+offset_bottom = 68.0
+theme_override_font_sizes/font_size = 30
+text = "BUSCAR LOS OBJETOS"
+
+[node name="Marcador" type="Label" parent="CanvasLayer" unique_id=873973767]
+offset_left = 899.0
+offset_top = 25.0
+offset_right = 1121.0
+offset_bottom = 80.0
+theme_override_font_sizes/font_size = 40
+text = "Objetos 0/5"
+
+[node name="hasGanado" type="Label" parent="CanvasLayer" unique_id=1946833952]
+offset_left = 388.0
+offset_top = 242.0
+offset_right = 783.0
+offset_bottom = 336.0
+theme_override_font_sizes/font_size = 60
+text = "HAS GANADO"
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=174586181]
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1880368726]
+offset_left = -1.0
+offset_top = 2.0
+offset_right = 1153.0
+offset_bottom = 648.0
+color = Color(9.776559e-09, 0.022909729, 0.02309496, 1)
+
+[node name="Blob" type="CharacterBody2D" parent="." unique_id=509470670]
+position = Vector2(96, 352)
+scale = Vector2(0.1, 0.1)
+script = ExtResource("2_ob1ir")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Blob" unique_id=986785677]
+position = Vector2(-959.9999, -3519.9998)
+scale = Vector2(9.999999, 9.999999)
+polygon = PackedVector2Array(93.99999, 323.99997, 79.99999, 328.99997, 71.99999, 338.99997, 65.99999, 350.99997, 62.999992, 361.99997, 61.999992, 368.99997, 67.99999, 373.99997, 77.99999, 377.99997, 92.99999, 379.99997, 105.99999, 378.99997, 116.99999, 376.99997, 124.99999, 371.99997, 129, 365.99997, 125.99999, 356.99997, 123.99999, 349.99997, 120.99999, 342.99997, 117.99999, 337.99997, 113.99999, 331.99997, 107.99999, 326.99997, 101.99999, 323.99997)
+
+[node name="Sprite2D" type="Sprite2D" parent="Blob" unique_id=1798721889]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("3_dv23a")
+
+[node name="PointLight2D" type="PointLight2D" parent="Blob" unique_id=1106094885]
+texture = SubResource("GradientTexture2D_yloa1")
+texture_scale = 35.0
+
+[node name="Objeto1" type="Area2D" parent="." unique_id=1308713097]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Objeto1" unique_id=1331467542]
+position = Vector2(251, 157)
+shape = SubResource("RectangleShape2D_yloa1")
+
+[node name="Polygon2D" type="Polygon2D" parent="Objeto1" unique_id=1096702755]
+polygon = PackedVector2Array(241, 142, 261, 142, 261, 172, 241, 172)
+
+[node name="Objeto2" type="Area2D" parent="." unique_id=133124300]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Objeto2" unique_id=999470500]
+position = Vector2(610, 349)
+shape = SubResource("RectangleShape2D_yloa1")
+
+[node name="Polygon2D" type="Polygon2D" parent="Objeto2" unique_id=330952221]
+position = Vector2(359, 192)
+polygon = PackedVector2Array(241, 142, 261, 142, 261, 172, 241, 172)
+
+[node name="Objeto3" type="Area2D" parent="." unique_id=989765622]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Objeto3" unique_id=852146141]
+position = Vector2(833, 154)
+shape = SubResource("RectangleShape2D_yloa1")
+
+[node name="Polygon2D" type="Polygon2D" parent="Objeto3" unique_id=634818208]
+position = Vector2(582, -3)
+polygon = PackedVector2Array(241, 142, 261, 142, 261, 172, 241, 172)
+
+[node name="Objeto4" type="Area2D" parent="." unique_id=1591797362]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Objeto4" unique_id=361045166]
+position = Vector2(1020, 407)
+shape = SubResource("RectangleShape2D_yloa1")
+
+[node name="Polygon2D" type="Polygon2D" parent="Objeto4" unique_id=1194536233]
+position = Vector2(769, 250)
+polygon = PackedVector2Array(241, 142, 261, 142, 261, 172, 241, 172)
+
+[node name="Objeto5" type="Area2D" parent="." unique_id=774804844]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Objeto5" unique_id=2056598650]
+position = Vector2(398, 539)
+shape = SubResource("RectangleShape2D_yloa1")
+
+[node name="Polygon2D" type="Polygon2D" parent="Objeto5" unique_id=1368053550]
+position = Vector2(147, 382)
+polygon = PackedVector2Array(241, 142, 261, 142, 261, 172, 241, 172)
